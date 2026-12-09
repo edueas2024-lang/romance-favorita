@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romance Favorita | Distribuidores Rayane & Eduardo — Piauí e Maranhão</title>
+    <meta name="description" content="Seja uma revendedora Romance Favorita no Piauí e Maranhão sem investimento inicial. Atendimento direto com Rayane e Eduardo em Teresina (Dirceu) e região.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fdf2f7',
+                            100: '#fce7f1',
+                            200: '#fad0e4',
+                            300: '#f7a8cd',
+                            400: '#f172ab',
+                            500: '#e64289', // Magenta principal
+                            600: '#d12169',
+                            700: '#b31451',
+                            800: '#941444',
+                            900: '#4c0a26', // Vinho profundo
+                            950: '#2d0415',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(76, 10, 38, 0.08)',
+                        'glow': '0 10px 25px -5px rgba(230, 66, 137, 0.35)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilos personalizados complementares */
+        body {
+            background-color: #fffbfc;
+            color: #1f171b;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, rgba(230, 66, 137, 0.14), transparent 50%),
+                        radial-gradient(circle at bottom left, rgba(76, 10, 38, 0.08), transparent 50%),
+                        linear-gradient(180deg, #fff5f9 0%, #ffffff 100%);
+        }
+        .card-glass {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+        }
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        .animate-float {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- =========================================================================
+         CONFIGURAÇÃO RÁPIDA (EDITE AQUI O NÚMERO DO WHATSAPP OFICIAL)
+         ========================================================================= -->
+    <script>
+        /**
+         * ATENÇÃO RAYANE & EDUARDO:
+         * Substitua o número abaixo pelo WhatsApp oficial de atendimento de vocês
+         * no formato: 55 + DDD + Número (apenas números, sem espaços ou traços).
+         * Exemplo para Teresina (DDD 86): "5586999999999"
+         */
+        let CONFIG_EMPRESA = {
+            whatsappNumero: "558694972216",
+            nomeDistribuidores: "Rayane e Eduardo",
+            enderecoCompleto: "Avenida Joaquim Nelson, 3585, Dirceu — Edifício Adelaide Freitas Saraiva, Sala 201, Teresina - PI"
+        };
+    </script>
+
+    <!-- =========================================================================
+         BARRA DE NAVEGAÇÃO (HEADER)
+         ========================================================================= -->
+    <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-brand-100 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Área da Logo da Empresa -->
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <!-- 
+                        PARA INSERIR A LOGO DEFINITIVA NO CÓDIGO:
+                        Troque o 'src' da tag <img> abaixo pelo caminho do arquivo da sua logo (ex: "logo-romance.png")
+                        e remova a classe 'hidden' da <img> e adicione 'hidden' no <div id="logoPlaceholder">.
+                    -->
+                    <div id="logoContainer" class="relative flex items-center justify-center">
+                        <img id="headerLogoImg" src="" alt="Logo Romance Favorita" class="hidden h-12 w-auto max-w-[160px] object-contain rounded-lg">
+                        
+                        <!-- Placeholder estilizado da Logo enquanto não carrega imagem -->
+                        <div id="logoPlaceholder" class="flex items-center gap-2.5">
+                            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-900 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+                                <i class="fa-solid fa-heart text-lg"></i>
+                            </div>
+                            <div class="flex flex-col">
+                                <span class="font-serif font-bold text-xl leading-none text-brand-900 tracking-tight">
+                                    Romance <span class="text-brand-500">Favorita</span>
+                                </span>
+                                <span class="text-[11px] font-semibold uppercase tracking-wider text-gray-500 mt-1">
+                                    Rayane & Eduardo
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-gray-700">
+                    <a href="#inicio" class="hover:text-brand-600 transition-colors">Início</a>
+                    <a href="#como-funciona" class="hover:text-brand-600 transition-colors">Como Funciona</a>
+                    <a href="#distribuidores" class="hover:text-brand-600 transition-colors">Rayane & Eduardo</a>
+                    <a href="#onde-atendemos" class="hover:text-brand-600 transition-colors">Piauí & Maranhão</a>
+                    <a href="#nossa-loja" class="hover:text-brand-600 transition-colors">Nossa Loja</a>
+                </nav>
+
+                <!-- Botões de Ação Header -->
+                <div class="flex items-center gap-2.5">
+                    <!-- Botão discreto para personalizar Logo/Foto/WhatsApp na hora -->
+                    <button onclick="abrirModalPersonalizacao()" title="Inserir Logo, Foto e WhatsApp" class="p-2.5 rounded-xl border border-brand-200 text-brand-700 hover:bg-brand-50 transition-colors text-xs font-semibold flex items-center gap-1.5">
+                        <i class="fa-solid fa-camera"></i>
+                        <span class="hidden sm:inline">Personalizar Fotos</span>
+                    </button>
+
+                    <a href="#cadastro" class="px-4 sm:px-5 py-2.5 rounded-xl bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-700 hover:to-brand-600 text-white text-sm font-bold shadow-glow transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
+                        <span>Quero Revender</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         HERO SECTION (DESTAQUE PRINCIPAL)
+         ========================================================================= -->
+    <section id="inicio" class="hero-gradient pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Coluna de Texto (Esquerda) -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-100/80 border border-brand-200 text-brand-800 text-xs sm:text-sm font-bold">
+                        <span class="w-2 h-2 rounded-full bg-brand-500 animate-ping"></span>
+                        <span>Atendimento Oficial no Piauí e Maranhão</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-extrabold text-brand-950 leading-[1.15] tracking-tight">
+                        Conquiste sua independência financeira revendendo <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-brand-500">Romance Favorita</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Comece a lucrar hoje mesmo <strong>sem precisar investir nada do seu bolso</strong>. Receba kits completos de moda íntima, fitness, casual e infantil com suporte direto de <strong>Rayane e Eduardo</strong>.
+                    </p>
+
+                    <!-- Selos de Vantagens Rápidas -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 max-w-xl mx-auto lg:mx-0">
+                        <div class="flex items-center justify-center lg:justify-start gap-2.5 bg-white px-4 py-3 rounded-2xl border border-brand-100 shadow-sm">
+                            <div class="w-8 h-8 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-hand-holding-dollar"></i>
+                            </div>
+                            <span class="text-xs font-bold text-gray-800">Zero Investimento Inicial</span>
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-2.5 bg-white px-4 py-3 rounded-2xl border border-brand-100 shadow-sm">
+                            <div class="w-8 h-8 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-rotate"></i>
+                            </div>
+                            <span class="text-xs font-bold text-gray-800">Devolva o que não vender</span>
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-2.5 bg-white px-4 py-3 rounded-2xl border border-brand-100 shadow-sm">
+                            <div class="w-8 h-8 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-percent"></i>
+                            </div>
+                            <span class="text-xs font-bold text-gray-800">Comissões de 30% a 40%</span>
+                        </div>
+                    </div>
+
+                    <!-- Botões CTA -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-3">
+                        <a href="#cadastro" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-700 hover:to-brand-600 text-white font-bold text-base shadow-glow transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-3">
+                            <span>Fazer Pré-Cadastro Agora</span>
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                        </a>
+                        <a href="#nossa-loja" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-white hover:bg-brand-50 text-brand-900 border border-brand-200 font-bold text-base transition-all flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-location-dot text-brand-500"></i>
+                            <span>Conhecer Nossa Loja</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Coluna Visual / Destaque da Marca (Direita) -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md">
+                        <!-- Card Decorativo Principal -->
+                        <div class="relative rounded-3xl bg-gradient-to-br from-brand-900 via-brand-800 to-brand-600 p-7 sm:p-8 text-white shadow-2xl overflow-hidden">
+                            <!-- Círculos decorativos de fundo -->
+                            <div class="absolute -top-12 -right-12 w-40 h-40 rounded-full bg-white/10 blur-xl"></div>
+                            <div class="absolute -bottom-10 -left-10 w-36 h-36 rounded-full bg-brand-400/20 blur-xl"></div>
+
+                            <!-- Espaço de Destaque para Logo no Banner -->
+                            <div class="relative z-10 flex flex-col items-center text-center">
+                                <div class="w-full bg-white/95 rounded-2xl p-5 mb-6 shadow-lg flex flex-col items-center justify-center min-h-[115px]">
+                                    <img id="heroLogoImg" src="" alt="Logo Romance Favorita" class="hidden max-h-20 w-auto object-contain">
+                                    <div id="heroLogoPlaceholder" class="text-center">
+                                        <p class="font-serif font-bold text-2xl sm:text-3xl text-brand-900">
+                                            Romance <span class="text-brand-500">Favorita</span>
+                                        </p>
+                                        <p class="text-xs font-bold uppercase tracking-[0.2em] text-brand-700 mt-1">
+                                            Moda Íntima & Fitness
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <span class="inline-block px-3.5 py-1 rounded-full bg-white/15 text-xs font-semibold tracking-wide mb-3">
+                                    Distribuidora Autorizada • PI & MA
+                                </span>
+
+                                <h2 class="text-xl sm:text-2xl font-bold leading-snug mb-3">
+                                    Peças que vendem sozinhas pela qualidade e conforto
+                                </h2>
+
+                                <p class="text-sm text-brand-100 leading-relaxed mb-6">
+                                    Trabalhamos com linhas exclusivas de Lingerie, Moda Fitness, Pijamas, Casual e Linha Infantil com alta aceitação e giro rápido.
+                                </p>
+
+                                <!-- Categorias em destaque -->
+                                <div class="grid grid-cols-2 gap-2.5 w-full text-left text-xs font-semibold">
+                                    <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 flex items-center gap-2.5">
+                                        <i class="fa-solid fa-sparkles text-brand-300"></i>
+                                        <span>Moda Íntima</span>
+                                    </div>
+                                    <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 flex items-center gap-2.5">
+                                        <i class="fa-solid fa-dumbbell text-brand-300"></i>
+                                        <span>Linha Fitness</span>
+                                    </div>
+                                    <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 flex items-center gap-2.5">
+                                        <i class="fa-solid fa-shirt text-brand-300"></i>
+                                        <span>Moda Casual</span>
+                                    </div>
+                                    <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 flex items-center gap-2.5">
+                                        <i class="fa-solid fa-child-reaching text-brand-300"></i>
+                                        <span>Linha Infantil</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Selo Flutuante -->
+                        <div class="animate-float hidden sm:flex items-center gap-3 bg-white rounded-2xl p-3.5 shadow-xl border border-brand-100 absolute -bottom-5 -left-6">
+                            <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500 font-medium">Análise Rápida</p>
+                                <p class="text-sm font-extrabold text-gray-900">Cadastro direto no WhatsApp</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         COMO FUNCIONA A CONSIGNAÇÃO (3 PASSOS SIMPLES)
+         ========================================================================= -->
+    <section id="como-funciona" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-brand-600">Modelo Sem Riscos</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-950 mt-2">
+                    Como funciona para ser nossa revendedora?
+                </h2>
+                <p class="text-gray-600 mt-3 text-sm sm:text-base">
+                    Nosso sistema de consignação foi pensado para você começar sem gastar nada e ter acompanhamento em cada etapa.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Passo 1 -->
+                <div class="relative bg-brand-50/50 rounded-3xl p-8 border border-brand-100 hover:border-brand-300 transition-all hover:shadow-soft">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-600 text-white font-extrabold text-lg flex items-center justify-center shadow-md mb-6">
+                        1
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-950 mb-3">Pré-Cadastro e Análise</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Preencha seus dados básicos aqui no site (Nome, Data de Nascimento, Cidade e CPF) e envie direto para o nosso WhatsApp para análise rápida e segura.
+                    </p>
+                </div>
+
+                <!-- Passo 2 -->
+                <div class="relative bg-brand-50/50 rounded-3xl p-8 border border-brand-100 hover:border-brand-300 transition-all hover:shadow-soft">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-600 text-white font-extrabold text-lg flex items-center justify-center shadow-md mb-6">
+                        2
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-950 mb-3">Receba seu Kit de Produtos</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Após a aprovação, você retira sua sacola recheada de lançamentos na nossa loja no Dirceu ou recebe através da nossa rota de atendimento no Piauí e Maranhão.
+                    </p>
+                </div>
+
+                <!-- Passo 3 -->
+                <div class="relative bg-brand-50/50 rounded-3xl p-8 border border-brand-100 hover:border-brand-300 transition-all hover:shadow-soft">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-600 text-white font-extrabold text-lg flex items-center justify-center shadow-md mb-6">
+                        3
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-950 mb-3">Venda, Lucre e Acerte</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Você vende durante o ciclo, fica com a sua comissão (30% a 40%), paga apenas o que vendeu e devolve as peças que não foram vendidas sem prejuízo!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         DISTRIBUIDORES RESPONSÁVEIS: RAYANE & EDUARDO
+         ========================================================================= -->
+    <section id="distribuidores" class="py-16 sm:py-24 bg-gradient-to-b from-brand-50/70 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-[2rem] p-6 sm:p-10 lg:p-14 shadow-soft border border-brand-100">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    
+                    <!-- Moldura da Foto de Rayane e Eduardo -->
+                    <div class="lg:col-span-5">
+                        <div class="relative mx-auto max-w-sm">
+                            <div class="aspect-[4/5] rounded-3xl overflow-hidden bg-gradient-to-br from-brand-100 via-brand-50 to-brand-200 border-4 border-white shadow-xl relative group">
+                                
+                                <!-- 
+                                    PARA INSERIR A FOTO DEFINITIVA DE RAYANE E EDUARDO NO CÓDIGO:
+                                    Coloque o arquivo de foto na mesma pasta e troque o 'src' abaixo (ex: "rayane-eduardo.jpg"),
+                                    removendo a classe 'hidden' da tag <img> e ocultando o 'fotoDistribuidoresPlaceholder'.
+                                -->
+                                <img id="fotoDistribuidoresImg" src="" alt="Rayane e Eduardo - Distribuidores Romance Favorita" class="hidden w-full h-full object-cover">
+
+                                <!-- Placeholder Visual Elegante para Foto -->
+                                <div id="fotoDistribuidoresPlaceholder" class="w-full h-full flex flex-col items-center justify-center p-6 text-center">
+                                    <div class="w-24 h-24 rounded-full bg-white shadow-md flex items-center justify-center text-brand-500 text-3xl mb-4">
+                                        <i class="fa-solid fa-user-group"></i>
+                                    </div>
+                                    <p class="font-serif font-bold text-xl text-brand-900">Rayane & Eduardo</p>
+                                    <p class="text-xs text-brand-700 font-semibold mt-1">Distribuidores Responsáveis</p>
+                                    <p class="text-xs text-gray-500 mt-3 max-w-[220px]">
+                                        Clique no botão abaixo para inserir a foto oficial de vocês aqui na página.
+                                    </p>
+                                    <button onclick="abrirModalPersonalizacao()" class="mt-4 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold shadow transition-colors flex items-center gap-2">
+                                        <i class="fa-solid fa-upload"></i>
+                                        <span>Adicionar Foto Agora</span>
+                                    </button>
+                                </div>
+
+                                <!-- Tarja Inferior com Nomes -->
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-brand-950/90 via-brand-950/60 to-transparent p-5 text-white">
+                                    <p class="font-bold text-lg leading-tight">Rayane & Eduardo</p>
+                                    <p class="text-xs text-brand-200">Distribuidores Autorizados Romance Favorita</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Apresentação e Compromisso -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100 text-brand-800 text-xs font-bold">
+                            <i class="fa-solid fa-handshake"></i>
+                            <span>Atendimento Próximo e Humanizado</span>
+                        </div>
+
+                        <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-950 leading-tight">
+                            Olá! Somos <span class="text-brand-600">Rayane e Eduardo</span>, seus distribuidores responsáveis.
+                        </h2>
+
+                        <p class="text-gray-600 text-base leading-relaxed">
+                            Nossa missão é ajudar mulheres e empreendedores do <strong>Piauí e do Maranhão</strong> a conquistarem uma renda extra real — ou até mesmo sua principal fonte de renda — trabalhando com uma das marcas mais queridas do Brasil.
+                        </p>
+
+                        <p class="text-gray-600 text-base leading-relaxed">
+                            Aqui você não fala com robôs: nós acompanhamos de perto desde a aprovação do seu cadastro até a escolha das melhores peças para o perfil das suas clientes, oferecendo dicas de vendas, suporte pelo WhatsApp e atendimento presencial em nossa sala comercial.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-brand-50/70 border border-brand-100">
+                                <div class="w-10 h-10 rounded-xl bg-white text-brand-600 flex items-center justify-center shrink-0 shadow-sm">
+                                    <i class="fa-solid fa-headset"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-brand-950">Suporte Direto</h4>
+                                    <p class="text-xs text-gray-600 mt-0.5">Acompanhamento próximo em cada ciclo de acerto e reposição.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-brand-50/70 border border-brand-100">
+                                <div class="w-10 h-10 rounded-xl bg-white text-brand-600 flex items-center justify-center shrink-0 shadow-sm">
+                                    <i class="fa-solid fa-bag-shopping"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-brand-950">Variedade e Lançamentos</h4>
+                                    <p class="text-xs text-gray-600 mt-0.5">Kits atualizados com as coleções que mais vendem na região.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-2">
+                            <a href="#cadastro" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-brand-900 hover:bg-brand-800 text-white font-bold text-sm transition-all shadow-md">
+                                <span>Falar com Rayane e Eduardo</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ÁREA DE ATENDIMENTO (PIAUÍ E MARANHÃO) + ENDEREÇO DA LOJA FÍSICA
+         ========================================================================= -->
+    <section id="onde-atendemos" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                
+                <!-- Card 1: Cobertura Piauí e Maranhão -->
+                <div class="lg:col-span-6 rounded-3xl bg-gradient-to-br from-brand-900 to-brand-950 text-white p-8 sm:p-10 flex flex-col justify-between shadow-xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-48 h-48 bg-brand-500/20 rounded-full blur-2xl -mr-10 -mt-10"></div>
+                    
+                    <div class="relative z-10">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 text-brand-200 text-xs font-bold mb-5">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>Área de Atuação Regional</span>
+                        </span>
+
+                        <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight mb-4">
+                            Atendemos revendedoras no <span class="text-brand-300">Piauí</span> e no <span class="text-brand-300">Maranhão</span>
+                        </h2>
+
+                        <p class="text-brand-100 text-sm sm:text-base leading-relaxed mb-6">
+                            Seja na capital ou no interior, temos estrutura logística e atendimento organizado para levar os produtos Romance Favorita até você.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-white/10">
+                                <div class="flex items-center gap-2.5 font-bold text-base text-white mb-1">
+                                    <i class="fa-solid fa-location-pin text-brand-400"></i>
+                                    <span>Estado do Piauí (PI)</span>
+                                </div>
+                                <p class="text-xs text-brand-100 leading-relaxed">
+                                    Teresina (sede no Grande Dirceu) e municípios atendidos pelas nossas rotas regionais.
+                                </p>
+                            </div>
+
+                            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-white/10">
+                                <div class="flex items-center gap-2.5 font-bold text-base text-white mb-1">
+                                    <i class="fa-solid fa-location-pin text-brand-400"></i>
+                                    <span>Estado do Maranhão (MA)</span>
+                                </div>
+                                <p class="text-xs text-brand-100 leading-relaxed">
+                                    Timon, região metropolitana e cidades do leste/interior maranhense com atendimento ativo.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-brand-200">
+                        <span>Consulte disponibilidade na sua cidade pelo pré-cadastro</span>
+                        <a href="#cadastro" class="text-white font-bold underline hover:text-brand-300">Cadastrar agora →</a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Endereço da Loja Física -->
+                <div id="nossa-loja" class="lg:col-span-6 rounded-3xl bg-brand-50/70 border border-brand-200 p-8 sm:p-10 flex flex-col justify-between shadow-soft">
+                    <div>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100 text-brand-800 text-xs font-bold mb-5">
+                            <i class="fa-solid fa-store"></i>
+                            <span>Ponto de Apoio & Retirada</span>
+                        </span>
+
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-950 leading-tight mb-4">
+                            Visite Nossa Loja Física
+                        </h2>
+
+                        <p class="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
+                            Contamos com espaço físico estruturado em Teresina para receber você, apresentar as coleções de perto, realizar cadastros e fazer a entrega e acerto dos kits.
+                        </p>
+
+                        <!-- Box Destacado com o Endereço Oficial -->
+                        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-brand-100 shadow-sm space-y-4">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl shrink-0">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-extrabold uppercase tracking-wider text-brand-600">Endereço Oficial</p>
+                                    <p class="text-base sm:text-lg font-bold text-gray-900 mt-1">
+                                        Avenida Joaquim Nelson, 3585 — Dirceu
+                                    </p>
+                                    <p class="text-sm font-medium text-gray-700 mt-0.5">
+                                        Edifício Adelaide Freitas Saraiva, Sala 201
+                                    </p>
+                                    <p class="text-xs text-gray-500 mt-1">
+                                        Teresina - Piauí
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="pt-3 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3 text-xs text-gray-600">
+                                <div class="flex items-center gap-2">
+                                    <i class="fa-regular fa-clock text-brand-500"></i>
+                                    <span>Segunda a Sábado • Atendimento com hora marcada ou comercial</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botões de Mapa e Rota -->
+                    <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Avenida+Joaquim+Nelson+3585+Dirceu+Teresina+PI" target="_blank" rel="noopener noreferrer" class="flex-1 py-3.5 px-5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm text-center shadow-md transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-map-pin"></i>
+                            <span>Abrir no Google Maps</span>
+                        </a>
+                        <button onclick="copiarEndereco()" class="py-3.5 px-5 rounded-xl bg-white hover:bg-brand-50 text-brand-900 border border-brand-200 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                            <i class="fa-regular fa-copy"></i>
+                            <span id="btnCopiarTexto">Copiar Endereço</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         FORMULÁRIO DE PRÉ-CADASTRO PARA ANÁLISE (INTEGRAÇÃO WHATSAPP)
+         ========================================================================= -->
+    <section id="cadastro" class="py-16 sm:py-24 bg-gradient-to-b from-white via-brand-50/80 to-brand-100/50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="bg-white rounded-[2rem] shadow-2xl border border-brand-100 overflow-hidden">
+                <!-- Cabeçalho do Formulário -->
+                <div class="bg-gradient-to-r from-brand-900 via-brand-800 to-brand-600 px-6 py-8 sm:px-10 sm:py-10 text-white text-center">
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/15 text-xs font-bold uppercase tracking-wider mb-3">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Análise Rápida e Segura</span>
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold">
+                        Faça seu Pré-Cadastro de Revendedora
+                    </h2>
+                    <p class="text-brand-100 text-sm sm:text-base max-w-xl mx-auto mt-2">
+                        Preencha os 4 dados abaixo necessários para análise. Ao finalizar, você será direcionado(a) diretamente para o WhatsApp de <strong>Rayane e Eduardo</strong>.
+                    </p>
+                </div>
+
+                <!-- Corpo do Formulário -->
+                <form id="formCadastro" class="p-6 sm:p-10 space-y-6" novalidate>
+                    
+                    <!-- Alerta de Erro de Validação -->
+                    <div id="alertaErro" class="hidden p-4 rounded-2xl bg-red-50 border border-red-200 text-red-700 text-sm flex items-start gap-3">
+                        <i class="fa-solid fa-circle-exclamation mt-0.5 text-red-500"></i>
+                        <div id="alertaErroTexto">Por favor, preencha todos os campos corretamente.</div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        
+                        <!-- 1. Nome Completo -->
+                        <div class="sm:col-span-2">
+                            <label for="nomeCompleto" class="block text-sm font-bold text-gray-800 mb-2">
+                                Nome Completo <span class="text-brand-600">*</span>
+                            </label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-gray-400">
+                                    <i class="fa-regular fa-user"></i>
+                                </span>
+                                <input type="text" id="nomeCompleto" name="nomeCompleto" required
+                                    placeholder="Digite seu nome e sobrenome completos"
+                                    class="w-full pl-11 pr-4 py-3.5 rounded-xl border border-gray-300 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 outline-none transition-all text-gray-900 font-medium placeholder:text-gray-400">
+                            </div>
+                        </div>
+
+                        <!-- 2. Data de Nascimento -->
+                        <div>
+                            <label for="dataNascimento" class="block text-sm font-bold text-gray-800 mb-2">
+                                Data de Nascimento <span class="text-brand-600">*</span>
+                            </label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-gray-400">
+                                    <i class="fa-regular fa-calendar"></i>
+                                </span>
+                                <input type="text" id="dataNascimento" name="dataNascimento" inputmode="numeric" maxlength="10" required
+                                    placeholder="DD/MM/AAAA"
+                                    class="w-full pl-11 pr-4 py-3.5 rounded-xl border border-gray-300 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 outline-none transition-all text-gray-900 font-medium placeholder:text-gray-400">
+                            </div>
+                        </div>
+
+                        <!-- 3. CPF -->
+                        <div>
+                            <label for="cpf" class="block text-sm font-bold text-gray-800 mb-2">
+                                CPF (para análise de cadastro) <span class="text-brand-600">*</span>
+                            </label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-gray-400">
+                                    <i class="fa-regular fa-id-card"></i>
+                                </span>
+                                <input type="text" id="cpf" name="cpf" inputmode="numeric" maxlength="14" required
+                                    placeholder="000.000.000-00"
+                                    class="w-full pl-11 pr-4 py-3.5 rounded-xl border border-gray-300 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 outline-none transition-all text-gray-900 font-medium placeholder:text-gray-400">
+                            </div>
+                        </div>
+
+                        <!-- 4. Estado (PI ou MA) -->
+                        <div>
+                            <label for="estado" class="block text-sm font-bold text-gray-800 mb-2">
+                                Estado <span class="text-brand-600">*</span>
+                            </label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-gray-400">
+                                    <i class="fa-solid fa-map"></i>
+                                </span>
+                                <select id="estado" name="estado" required
+                                    class="w-full pl-11 pr-4 py-3.5 rounded-xl border border-gray-300 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 outline-none transition-all text-gray-900 font-medium bg-white">
+                                    <option value="Piauí (PI)" selected>Piauí (PI)</option>
+                                    <option value="Maranhão (MA)">Maranhão (MA)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- 5. Cidade -->
+                        <div>
+                            <label for="cidade" class="block text-sm font-bold text-gray-800 mb-2">
+                                Cidade (e Bairro, se Teresina) <span class="text-brand-600">*</span>
+                            </label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-gray-400">
+                                    <i class="fa-solid fa-city"></i>
+                                </span>
+                                <input type="text" id="cidade" name="cidade" required
+                                    placeholder="Ex: Teresina - Dirceu ou Timon"
+                                    class="w-full pl-11 pr-4 py-3.5 rounded-xl border border-gray-300 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 outline-none transition-all text-gray-900 font-medium placeholder:text-gray-400">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Aviso de Privacidade (LGPD) -->
+                    <div class="bg-gray-50 rounded-xl p-4 flex items-start gap-3 text-xs text-gray-600 border border-gray-200/80">
+                        <i class="fa-solid fa-lock text-brand-600 mt-0.5 text-sm"></i>
+                        <p>
+                            <strong>Seus dados estão protegidos:</strong> As informações preenchidas acima não ficam armazenadas em servidores públicos — elas são usadas exclusivamente para gerar sua mensagem de análise enviada diretamente para o WhatsApp oficial de <strong>Rayane e Eduardo</strong>.
+                        </p>
+                    </div>
+
+                    <!-- Botão de Envio para WhatsApp -->
+                    <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-700 hover:to-emerald-600 text-white font-extrabold text-base sm:text-lg shadow-lg shadow-emerald-600/25 transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-3">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <span>Enviar Dados para Análise no WhatsApp</span>
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         PERGUNTAS FREQUENTES (FAQ)
+         ========================================================================= -->
+    <section class="py-16 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-950">Dúvidas Frequentes</h2>
+                <p class="text-gray-600 text-sm mt-2">Tudo o que você precisa saber antes de iniciar sua revenda</p>
+            </div>
+
+            <div class="space-y-4">
+                <details class="group bg-brand-50/50 rounded-2xl border border-brand-100 p-5 cursor-pointer" open>
+                    <summary class="flex items-center justify-between font-bold text-brand-950 text-sm sm:text-base list-none">
+                        <span>Preciso pagar alguma taxa ou comprar um kit inicial?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-500 transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <p class="text-gray-600 text-sm mt-3 leading-relaxed">
+                        Não! Você não precisa fazer nenhum investimento inicial. Trabalhamos no modelo de consignação: você recebe as peças, vende e só paga o valor referente ao que vendeu, devolvendo as peças restantes no dia do acerto.
+                    </p>
+                </details>
+
+                <details class="group bg-brand-50/50 rounded-2xl border border-brand-100 p-5 cursor-pointer">
+                    <summary class="flex items-center justify-between font-bold text-brand-950 text-sm sm:text-base list-none">
+                        <span>Por que o CPF e a Data de Nascimento são solicitados?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-500 transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <p class="text-gray-600 text-sm mt-3 leading-relaxed">
+                        Como liberamos mercadorias de alto valor sem cobrança antecipada (consignação), realizamos uma análise cadastral simples junto à distribuidora para liberar o seu limite de peças.
+                    </p>
+                </details>
+
+                <details class="group bg-brand-50/50 rounded-2xl border border-brand-100 p-5 cursor-pointer">
+                    <summary class="flex items-center justify-between font-bold text-brand-950 text-sm sm:text-base list-none">
+                        <span>Vocês entregam em outras cidades do Piauí e Maranhão?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-500 transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <p class="text-gray-600 text-sm mt-3 leading-relaxed">
+                        Sim! Além do atendimento presencial em nossa sala no Edifício Adelaide Freitas Saraiva (Av. Joaquim Nelson, 3585 - Dirceu, Teresina), atendemos diversas cidades do Piauí e do Maranhão. Envie seu pré-cadastro informando sua cidade para combinarmos a entrega!
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         RODAPÉ (FOOTER)
+         ========================================================================= -->
+    <footer class="bg-brand-950 text-white pt-14 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                
+                <!-- Marca -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-10 h-10 rounded-xl bg-brand-500 flex items-center justify-center text-white">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <div>
+                            <p class="font-serif font-bold text-xl leading-none">Romance Favorita</p>
+                            <p class="text-xs text-brand-300 mt-1">Distribuidores Rayane & Eduardo</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-brand-200/80 leading-relaxed">
+                        Oportunidade real de renda extra com moda íntima, fitness, casual e infantil sem investimento inicial no Piauí e Maranhão.
+                    </p>
+                </div>
+
+                <!-- Endereço -->
+                <div class="space-y-3">
+                    <h4 class="font-bold text-base text-white">Nossa Loja Física</h4>
+                    <p class="text-sm text-brand-200/90 leading-relaxed flex items-start gap-2.5">
+                        <i class="fa-solid fa-location-dot text-brand-400 mt-1"></i>
+                        <span>
+                            Avenida Joaquim Nelson, 3585, Dirceu<br>
+                            Edifício Adelaide Freitas Saraiva, Sala 201<br>
+                            Teresina - Piauí
+                        </span>
+                    </p>
+                </div>
+
+                <!-- Atendimento -->
+                <div class="space-y-3">
+                    <h4 class="font-bold text-base text-white">Região de Atendimento</h4>
+                    <p class="text-sm text-brand-200/90">
+                        <i class="fa-solid fa-map-pin text-brand-400 mr-2"></i>
+                        Todo o Piauí (PI) e Maranhão (MA)
+                    </p>
+                    <div class="pt-2">
+                        <a href="#cadastro" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-xs font-bold transition-colors">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>Iniciar Pré-Cadastro</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-brand-300/70">
+                <p>© 2026 Distribuidora Romance Favorita — Rayane & Eduardo. Todos os direitos reservados.</p>
+                <p>Moda Íntima • Fitness • Casual • Infantil</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================================
+         BOTÃO FLUTUANTE DO WHATSAPP (MOBILE & DESKTOP)
+         ========================================================================= -->
+    <a href="#cadastro" title="Fazer pré-cadastro pelo WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl shadow-emerald-600/30 flex items-center justify-center text-2xl transition-transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- =========================================================================
+         MODAL DE PERSONALIZAÇÃO RÁPIDA (PARA RAYANE & EDUARDO TESTAREM FOTOS/LOGO)
+         ========================================================================= -->
+    <div id="modalPersonalizacao" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-brand-100 space-y-5">
+            <div class="flex items-center justify-between border-b border-gray-100 pb-3">
+                <h3 class="font-extrabold text-lg text-brand-950">Personalizar Fotos e WhatsApp</h3>
+                <button onclick="fecharModalPersonalizacao()" class="w-8 h-8 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-600">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <p class="text-xs text-gray-600 leading-relaxed">
+                Carregue abaixo a <strong>Logo da Empresa</strong>, a <strong>Foto de Rayane e Eduardo</strong> e defina o <strong>Número de WhatsApp</strong> para visualizar o site completo imediatamente:
+            </p>
+
+            <div class="space-y-4">
+                <!-- Upload Logo -->
+                <div>
+                    <label class="block text-xs font-bold text-gray-800 mb-1.5">1. Logo da Empresa</label>
+                    <input type="file" accept="image/*" onchange="carregarImagemPreview(event, 'logo')"
+                        class="w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-brand-100 file:text-brand-700 hover:file:bg-brand-200 cursor-pointer">
+                </div>
+
+                <!-- Upload Foto Distribuidores -->
+                <div>
+                    <label class="block text-xs font-bold text-gray-800 mb-1.5">2. Foto de Rayane e Eduardo</label>
+                    <input type="file" accept="image/*" onchange="carregarImagemPreview(event, 'foto')"
+                        class="w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-brand-100 file:text-brand-700 hover:file:bg-brand-200 cursor-pointer">
+                </div>
+
+                <!-- Número WhatsApp -->
+                <div>
+                    <label for="inputWhatsappConfig" class="block text-xs font-bold text-gray-800 mb-1.5">3. WhatsApp de Atendimento (com DDD)</label>
+                    <input type="text" id="inputWhatsappConfig" placeholder="Ex: 86999999999"
+                        class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 text-sm focus:border-brand-500 outline-none">
+                </div>
+            </div>
+
+            <div class="pt-2 flex justify-end gap-2">
+                <button onclick="salvarConfiguracaoModal()" class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm transition-colors">
+                    Aplicar no Site
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         SCRIPTS DE MÁSCARA, VALIDAÇÃO E ENVIO PARA O WHATSAPP
+         ========================================================================= -->
+    <script>
+        // 1. Máscara automática para Data de Nascimento (DD/MM/AAAA)
+        const inputData = document.getElementById('dataNascimento');
+        inputData.addEventListener('input', function (e) {
+            let v = e.target.value.replace(/\D/g, '');
+            if (v.length > 8) v = v.slice(0, 8);
+            if (v.length >= 5) {
+                e.target.value = `${v.slice(0, 2)}/${v.slice(2, 4)}/${v.slice(4)}`;
+            } else if (v.length >= 3) {
+                e.target.value = `${v.slice(0, 2)}/${v.slice(2)}`;
+            } else {
+                e.target.value = v;
+            }
+        });
+
+        // 2. Máscara automática para CPF (000.000.000-00)
+        const inputCpf = document.getElementById('cpf');
+        inputCpf.addEventListener('input', function (e) {
+            let v = e.target.value.replace(/\D/g, '');
+            if (v.length > 11) v = v.slice(0, 11);
+            if (v.length > 9) {
+                e.target.value = `${v.slice(0, 3)}.${v.slice(3, 6)}.${v.slice(6, 9)}-${v.slice(9)}`;
+            } else if (v.length > 6) {
+                e.target.value = `${v.slice(0, 3)}.${v.slice(3, 6)}.${v.slice(6)}`;
+            } else if (v.length > 3) {
+                e.target.value = `${v.slice(0, 3)}.${v.slice(3)}`;
+            } else {
+                e.target.value = v;
+            }
+        });
+
+        // 3. Função auxiliar de validação matemática de CPF
+        function validarCPF(cpfStr) {
+            const cpf = cpfStr.replace(/\D/g, '');
+            if (cpf.length !== 11 || /^(\d)\1{10}$/.test(cpf)) return false;
+            let soma = 0, resto;
+            for (let i = 1; i <= 9; i++) soma += parseInt(cpf.substring(i - 1, i)) * (11 - i);
+            resto = (soma * 10) % 11;
+            if (resto === 10 || resto === 11) resto = 0;
+            if (resto !== parseInt(cpf.substring(9, 10))) return false;
+            soma = 0;
+            for (let i = 1; i <= 10; i++) soma += parseInt(cpf.substring(i - 1, i)) * (12 - i);
+            resto = (soma * 10) % 11;
+            if (resto === 10 || resto === 11) resto = 0;
+            return resto === parseInt(cpf.substring(10, 11));
+        }
+
+        // 4. Envio do Formulário para o WhatsApp
+        const formCadastro = document.getElementById('formCadastro');
+        const alertaErro = document.getElementById('alertaErro');
+        const alertaErroTexto = document.getElementById('alertaErroTexto');
+
+        function mostrarErro(mensagem) {
+            alertaErroTexto.textContent = mensagem;
+            alertaErro.classList.remove('hidden');
+            alertaErro.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        formCadastro.addEventListener('submit', function (e) {
+            e.preventDefault();
+            alertaErro.classList.add('hidden');
+
+            const nome = document.getElementById('nomeCompleto').value.trim();
+            const nascimento = document.getElementById('dataNascimento').value.trim();
+            const cpf = document.getElementById('cpf').value.trim();
+            const estado = document.getElementById('estado').value;
+            const cidade = document.getElementById('cidade').value.trim();
+
+            // Validações
+            if (nome.split(' ').length < 2 || nome.length < 5) {
+                mostrarErro('Por favor, informe seu nome e sobrenome completos.');
+                return;
+            }
+
+            if (!/^\d{2}\/\d{2}\/\d{4}$/.test(nascimento)) {
+                mostrarErro('Por favor, informe uma data de nascimento válida no formato DD/MM/AAAA.');
+                return;
+            }
+
+            if (!validarCPF(cpf)) {
+                mostrarErro('O CPF informado parece inválido. Confira os dígitos e tente novamente.');
+                return;
+            }
+
+            if (cidade.length < 2) {
+                mostrarErro('Por favor, informe a sua cidade.');
+                return;
+            }
+
+            // Monta mensagem formatada para o WhatsApp de Rayane & Eduardo
+            const mensagem = 
+`Olá, *Rayane e Eduardo*! 👋
+Gostaria de fazer meu *pré-cadastro para análise* como revendedora *Romance Favorita*.
+
+📋 *Dados para Análise:*
+• *Nome Completo:* ${nome}
+• *Data de Nascimento:* ${nascimento}
+• *CPF:* ${cpf}
+• *Cidade/Estado:* ${cidade} - ${estado}
+
+Aguardo o retorno de vocês! 💖`;
+
+            const numeroLimpo = CONFIG_EMPRESA.whatsappNumero.replace(/\D/g, '');
+            const urlWhatsapp = `https://wa.me/${numeroLimpo}?text=${encodeURIComponent(mensagem)}`;
+
+            // Abre o WhatsApp em nova aba
+            window.open(urlWhatsapp, '_blank', 'noopener,noreferrer');
+        });
+
+        // 5. Copiar Endereço da Loja
+        function copiarEndereco() {
+            const texto = "Avenida Joaquim Nelson, 3585, Dirceu - Edifício Adelaide Freitas Saraiva, Sala 201, Teresina - PI";
+            const tempInput = document.createElement("textarea");
+            tempInput.value = texto;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+
+            const btnTexto = document.getElementById('btnCopiarTexto');
+            btnTexto.textContent = "Endereço Copiado!";
+            setTimeout(() => {
+                btnTexto.textContent = "Copiar Endereço";
+            }, 2500);
+        }
+
+        // 6. Controles do Modal de Personalização (Logo, Foto e Número WhatsApp)
+        function abrirModalPersonalizacao() {
+            document.getElementById('modalPersonalizacao').classList.remove('hidden');
+        }
+
+        function fecharModalPersonalizacao() {
+            document.getElementById('modalPersonalizacao').classList.add('hidden');
+        }
+
+        function carregarImagemPreview(event, tipo) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                const dataUrl = e.target.result;
+                if (tipo === 'logo') {
+                    const headerImg = document.getElementById('headerLogoImg');
+                    const heroImg = document.getElementById('heroLogoImg');
+                    headerImg.src = dataUrl;
+                    heroImg.src = dataUrl;
+                    headerImg.classList.remove('hidden');
+                    heroImg.classList.remove('hidden');
+                    document.getElementById('logoPlaceholder').classList.add('hidden');
+                    document.getElementById('heroLogoPlaceholder').classList.add('hidden');
+                } else if (tipo === 'foto') {
+                    const fotoImg = document.getElementById('fotoDistribuidoresImg');
+                    fotoImg.src = dataUrl;
+                    fotoImg.classList.remove('hidden');
+                    document.getElementById('fotoDistribuidoresPlaceholder').classList.add('hidden');
+                }
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function salvarConfiguracaoModal() {
+            const novoNumero = document.getElementById('inputWhatsappConfig').value.replace(/\D/g, '');
+            if (novoNumero.length >= 10) {
+                CONFIG_EMPRESA.whatsappNumero = novoNumero.startsWith('55') ? novoNumero : '55' + novoNumero;
+            }
+            fecharModalPersonalizacao();
+        }
+    </script>
+</body>
+</html>
